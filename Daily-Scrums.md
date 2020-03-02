@@ -17,7 +17,8 @@
 ## 29/02
 - Discussed Matlab code and added coverall badge  
 ## 1/03  
-- Linked Taiga to Github with webhook and team members added    
+- Linked Taiga to Github with webhook and team members added  
+- Decided as a group that documentation, scrums and sprints will be done on Taiga for the next sprints to follow
 ## 1/02
 - Team meeting to discuss whether we have met all sprint requirements  
 - Software Design lab
