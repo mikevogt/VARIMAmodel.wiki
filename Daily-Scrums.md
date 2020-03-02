@@ -9,11 +9,11 @@
 - Group members agree to meet 27/02 to try and resolve issues with Circle CI  
 - Arranged meeting with Client to discuss Project in further detail
 ## 27/02  
-- members manage to connect to circle CI  
+- Members manage to connect to circle CI  
 - Added Circle CI badge  
 - First meeting with client attended  
 ## 28/02  
-- members given the day to read clients code
+- Members given the day to read clients code
 ## 29/02
 - Discussed Matlab code and added coverall badge  
 ## 1/03  
