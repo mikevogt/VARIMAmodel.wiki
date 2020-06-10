@@ -1,1 +1,1 @@
-.
+explain what software we used why we used it and what we aimed to achieve by using it.
