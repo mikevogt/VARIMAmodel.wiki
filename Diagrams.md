@@ -1,1 +1,1 @@
-.
+Diagrams views portraying layout of app.
