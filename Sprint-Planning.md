@@ -1,0 +1,1 @@
+Detailed description of how we planned out our sprints
