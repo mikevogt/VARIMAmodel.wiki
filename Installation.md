@@ -1,1 +1,1 @@
-.
+Explain to users how to access project locally
