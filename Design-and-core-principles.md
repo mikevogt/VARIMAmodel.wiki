@@ -6,3 +6,4 @@
 
 * For our database we decided to use MySQL as it is easily compatible with PyQt5 and it allowed us to create a secure database that protects and stores our users private information.
 * Our aim with using this software was to allow users to be able to create an account and sign up for our app effortlessly whilst being reassured that their private information was secure as SQL allowed us to effectively encrypt passwords and store them securely and safely in our database.
+
