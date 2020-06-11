@@ -1,1 +1,0 @@
-Explain to users how to access project locally and explain to them how to use the project after it has been installed
