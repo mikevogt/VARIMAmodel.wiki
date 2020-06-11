@@ -2,7 +2,7 @@
 
 [Click here to have a to have a listed view of all our diagrams](https://github.com/mikevogt/VARIMAmodel/tree/master/Diagrams)
 
-[Click here to view our component Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/Component_Diagram.pdf)
+[Click here to view our Component Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/Component_Diagram.pdf)
 
 [Click here to view our Forecast Activity Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/Forecast_Activity.pdf)
 
