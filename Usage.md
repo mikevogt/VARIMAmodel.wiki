@@ -1,1 +1,0 @@
-Instruct users on how to use project after it has been installed
