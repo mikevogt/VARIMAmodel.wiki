@@ -1,1 +1,0 @@
-This should help navigate user through our github
