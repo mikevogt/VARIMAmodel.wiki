@@ -1,5 +1,6 @@
 # How did we plan our sprints and ensure that we were managing our time efficiently?
 [click here to go tour our taiga page and see our planned sprints](https://tree.taiga.io/project/mikevogt-mikevogtvarimamodel/backlog)
+[click here to see a listed view of all our recorded meetings ](https://tree.taiga.io/project/mikevogt-mikevogtvarimamodel/wiki/daily-scrum)
 
 * We used three platforms to communicate and plan out our sprints, these three platforms were WhatsApp, Skype and Taiga.
 * We used WhatsApp as it allowed us to create a group chat that each member is part of so that we could share daily updates, new ideas,general information and schedule meetings
