@@ -4,8 +4,6 @@
 
 [Click here to view our Component Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/ArimaModel_ComponentDiagram.pdf)
 
-[Click here to view our Forecast Activity Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/Forecast_Activity.pdf)
-
 [Click here to view our Login Activity Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/ArimaModel_Activity%20Diagrams.pdf)
 
 [Click here to view our Class Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/ArimaModel_ClassDiagram.pdf)
