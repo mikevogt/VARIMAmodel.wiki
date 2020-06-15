@@ -1,4 +1,4 @@
-# Welcome to the Scraped Through Coms 2 VARIMA Model Wiki!
+# Welcome to the Scraped Through Coms 2 ARIMA Model Wiki!
 
 
 * Quite simply our VARIMA model is a vector-auto-regressive model that is used to accurately predict future returns on stocks.
