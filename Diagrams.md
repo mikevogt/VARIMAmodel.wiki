@@ -12,8 +12,6 @@
 
 [Click here to view our State Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/SD_State_Diagrams.pdf)
 
-[Click here to view our Sequence Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/sequenceDiagram.pdf)
-
 [Click here to view our Deployment Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/ArimaModel_DeploymentDiagram.pdf)
 
 [Click here to view our Sequence Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/sequenceDiagram.pdf)
