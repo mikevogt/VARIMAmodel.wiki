@@ -6,11 +6,11 @@
 
 [Click here to view our Forecast Activity Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/Forecast_Activity.pdf)
 
-[Click here to view our Login Activity Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/Login_Activity.pdf)
+[Click here to view our Login Activity Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/ArimaModel_Activity%20Diagrams.pdf)
 
-[Click here to view our Class Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/SD_Class_Diagram.vpd.pdf)
+[Click here to view our Class Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/ArimaModel_ClassDiagram.pdf)
 
-[Click here to view our State Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/SD_State_Diagrams.pdf)
+[Click here to view our State Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/ArimaModel_StateDiagrams.pdf)
 
 [Click here to view our Deployment Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/ArimaModel_DeploymentDiagram.pdf)
 
