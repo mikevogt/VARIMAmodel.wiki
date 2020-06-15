@@ -1,5 +1,5 @@
 # How did we plan our sprints and ensure that we were managing our time efficiently?
-[click here to go tour our taiga page and see our planned sprints](https://tree.taiga.io/project/mikevogt-mikevogtvarimamodel/backlog)
+[click here to go to our taiga page and see our planned sprints](https://tree.taiga.io/project/mikevogt-mikevogtvarimamodel/backlog)
 
 [click here to see a listed view of all our recorded meetings ](https://tree.taiga.io/project/mikevogt-mikevogtvarimamodel/wiki/daily-scrum)
 
