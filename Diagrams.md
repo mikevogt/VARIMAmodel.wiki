@@ -6,7 +6,7 @@
 
 [Click here to view our Login Activity Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/ArimaModel_Activity%20Diagrams.pdf)
 
-[Click here to view our Class Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/ArimaModel_ClassDiagram.pdf)
+[Click here to view our Class Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/ArimaModel_ClassDiagram.vpd.pdf)
 
 [Click here to view our State Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/ArimaModel_StateDiagrams.pdf)
 
