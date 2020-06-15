@@ -14,6 +14,6 @@
 
 [Click here to view our Sequence Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/sequenceDiagram.pdf)
 
-[Click here to view our Deployment Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/UML%20Deployment%20Diagram%20-%20Higher%20Level%20UML%20Deployment%20Diagram.pdf)
+[Click here to view our Deployment Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/ArimaModel_DeploymentDiagram.pdf)
 
 [Click here to view our Sequence Diagram](https://github.com/mikevogt/VARIMAmodel/blob/master/Diagrams/sequenceDiagram.pdf)
